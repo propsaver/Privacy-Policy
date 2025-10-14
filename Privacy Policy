@@ -1,0 +1,118 @@
+Effective date: [October 14, 2025]
+
+1) Summary (TL;DR)
+
+Prop Saver compares prop-firm prices, surfaces discounts, and auto-applies codes on supported sites. We collect only what’s needed to make that work, never sell personal data, and you control notifications and data sharing. We use affiliate links; we may earn commissions at no extra cost to you.
+
+2) Scope
+
+This policy covers the Prop Saver browser extension and any related endpoints or dashboards we operate (together, the “Service”). It doesn’t cover third-party prop firms or sites we link to.
+
+3) Data We Collect
+
+We aim for minimal collection.
+
+A. Extension activity (functional)
+
+Page context on supported domains only (e.g., cart totals, plan type, coupon fields) to look up and apply discounts.
+
+Runtime events (e.g., “code applied,” “no code found,” “price checked”) for reliability.
+
+B. Technical diagnostics (optional/limited)
+
+Basic device and browser info (Chrome version, OS type), extension version, error logs and performance metrics.
+
+C. Settings and preferences
+
+Your extension preferences (notifications on/off, followed firms, currency, region).
+
+If you sign in (optional), a hashed identifier or account ID to sync preferences across devices.
+
+D. Support & communications
+
+Messages you send us (support emails, bug reports) and the contact info you provide.
+
+We do not collect: keystrokes, full page contents outside supported domains, passwords, credit-card numbers, or your full browsing history.
+
+4) How We Use Data
+
+To detect eligible discounts and auto-apply the best available code at checkout.
+
+To fetch real-time price and promo data from our APIs.
+
+To send optional price/discount notifications you enable.
+
+To fix bugs, improve performance, prevent abuse, and measure high-level usage (e.g., which features are used).
+
+To provide support when you contact us.
+
+5) Legal Bases (EEA/UK users)
+
+Performance of a contract: to provide core extension functionality.
+
+Legitimate interests: to keep the Service secure and improve it.
+
+Consent: for notifications, analytics where required, and optional features.
+
+6) Sharing & Disclosure
+
+Service providers: infrastructure, analytics, error logging, customer support—bound by confidentiality and data-processing terms.
+
+Affiliate networks/links: when you click a deal link, we may append a standard affiliate parameter so the partner can attribute commissions.
+
+Legal or safety: if required by law or to protect our rights, users, or the Service.
+
+No sale of personal data. We don’t sell your personal information.
+
+7) Cookies, Storage, and Permissions
+
+Chrome storage (sync/local): saves your settings and lightweight state.
+
+Network requests: to our API for live pricing and codes; to supported firms you choose to visit.
+
+Notifications (optional): to alert you to discounts or price drops.
+
+Host permissions: limited to supported firm domains so we can read relevant elements (e.g., cart totals) and inject a code when you ask or at checkout.
+You can review/change permissions in chrome://extensions.
+
+8) Data Retention
+
+Functional logs: typically ≤ 30–90 days unless needed longer for security/abuse investigations.
+
+Preferences: until you clear them or uninstall the extension.
+
+Support records: as required to resolve issues and for legal/compliance purposes.
+
+9) Security
+
+We use reasonable administrative, technical, and organizational measures (encryption in transit, access controls, least-privilege). No system is perfectly secure.
+
+10) Your Choices & Controls
+
+Turn features on/off in extension settings (e.g., notifications, followed firms).
+
+Limit site access or remove the extension at any time.
+
+Clear stored data via the extension or Chrome settings.
+
+Opt out of optional analytics where offered.
+
+11) Your Rights
+
+Depending on your region (e.g., EEA/UK/California), you may have rights to access, correct, delete, port, or object to processing of your personal data. 
+
+12) Children
+
+Prop Saver isn’t directed to children under 13 (or the applicable age of digital consent) and we don’t knowingly collect their data.
+
+13) International Transfers
+
+We may process data in countries outside your own. Where required, we use appropriate safeguards (e.g., Standard Contractual Clauses).
+
+14) Third-Party Sites
+
+When you visit a prop firm or click an affiliate link, their privacy terms apply. Review those policies for how they handle your data.
+
+15) Changes to This Policy
+
+We’ll update this policy as the product or laws change. We’ll post the new version here and update the “Effective date.” Material changes may be announced in-extension.
